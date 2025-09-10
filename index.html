@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Attendance System</h1>
+            <div class="attendance-summary">
+                <div class="summary-card">
+                    <h3 id="total-students">0</h3>
+                    <p>Total Students</p>
+                </div>
+                <div class="summary-card">
+                    <h3 id="present-count">0</h3>
+                    <p>Present</p>
+                </div>
+                <div class="summary-card">
+                    <h3 id="absent-count">0</h3>
+                    <p>Absent</p>
+                </div>
+            </div>
+        </header>
+        
+        <div class="controls">
+            <input type="text" id="search" class="search-box" placeholder="Search students...">
+            <div class="date-selector">
+                <button id="prev-date" class="btn">&larr;</button>
+                <div class="date-display" id="current-date">Loading...</div>
+                <button id="next-date" class="btn">&rarr;</button>
+            </div>
+            <button id="save-btn" class="btn">Save Attendance</button>
+        </div>
+        
+        <div class="students-grid" id="students-container">
+            <!-- Student cards will be generated here -->
+        </div>
+        
+        <div class="export-controls">
+            <button id="export-csv" class="btn">Export as CSV</button>
+            <button id="clear-data" class="btn btn-danger">Clear All Data</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
