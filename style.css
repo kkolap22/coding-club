@@ -77,7 +77,7 @@ h1 {
     border: 1px solid var(--gray-200);
     border-radius: 4px;
     flex-grow: 1;
-    max-width: 300px;
+    max-width: 150px;
 }
 
 .date-selector {
